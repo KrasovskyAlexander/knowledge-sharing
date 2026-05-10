@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Vite + TS</title>
+    </head>
+    <body>
+        <div id="app">
+            <div class="banner">
+                <video class="background-video" autoplay muted loop playsinline>
+                    <source src="/assets/ocean.mp4" type="video/mp4" />
+                    <p>
+                        Your browser doesn't support video.
+                        <a href="/assets/ocean.mp4">Download the video</a>
+                        instead.
+                    </p>
+                </video>
+
+                <svg class="text-cutout-overlay">
+                    <defs>
+                        <mask id="textCutout">
+                            <rect width="100%" height="100%" fill="white" />
+                            <text
+                                x="50%"
+                                y="50%"
+                                text-anchor="middle"
+                                dominant-baseline="middle"
+                                fill="black"
+                                font-size="120"
+                                font-weight="bold"
+                            >
+                                OCEAN
+                            </text>
+                        </mask>
+                    </defs>
+                    <rect
+                        width="100%"
+                        height="100%"
+                        fill="rgba(0,0,0,0.9)"
+                        mask="url(#textCutout)"
+                    />
+                </svg>
+            </div>
+        </div>
+        <script type="module" src="/src/main.ts"></script>
+    </body>
+</html>
